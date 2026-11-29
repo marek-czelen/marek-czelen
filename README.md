@@ -125,7 +125,7 @@ Custom Node-RED nodes for field-level encryption/decryption with CryptoJS, edito
 
 ### APTIV — Automotive Engineering & Validation Systems (Europe, USA, Mexico, China)
 
-**Senior Software Engineer** (current) · **Expert Software Engineer** · **Software Engineer**
+**Technical Lead Engineer**(current) · **Senior Software Engineer** · **Expert Software Engineer** · **Software Engineer**
 
 - **Architected a global laboratory equipment management platform** used by 1,000+ users across 4 continents, managing ~100,000 equipment assets and ~1,000,000 related process instances
 - **Contributed firmware** for tools deployed in 2,000+ measurement cards for automotive test systems
